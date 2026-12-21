@@ -44,7 +44,7 @@ The design template and individual design elements are free to use and were prov
 
 ## Project Status
 
-> **Current Status:** In Development
+> **Current Status:** Completed
 
 ## Local Development
 
@@ -58,7 +58,7 @@ The design template and individual design elements are free to use and were prov
 Clone the repository:
 
 ```bash
-git clone https://github.com/PatrickWagnerDev/Join.git
+git clone https://github.com/StefanSchmotzer/Join.git
 ```
 
 Create the file `src/environments/environment.ts` with the project URL and the publishable key. This file is excluded from the repository.
@@ -155,7 +155,7 @@ Row Level Security is enabled on all tables. Since Join is a demo project, all u
 
 ### Dummy Data
 
-The database contains 12 dummy contacts. Their email addresses use the reserved domain `join-demo.test` and their phone numbers are intentionally invalid, so no real person can be contacted.
+The database contains mostly dummy contacts. Their email addresses use the reserved domain `join-demo.test` and their phone numbers are intentionally invalid.
 
 It also contains 7 dummy tasks across all four statuses, with 15 subtasks and assigned contacts.
 
