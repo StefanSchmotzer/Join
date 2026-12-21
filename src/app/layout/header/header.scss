@@ -53,7 +53,8 @@
 
 @media (max-width: $global-mobile-breakpoint) {
   :host {
-    overflow-x: clip;
+    // Clips only the sides, so the open user menu stays visible below the header
+    clip-path: inset(0 0 -100vh);
   }
 
   .app-header {
